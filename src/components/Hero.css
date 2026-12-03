@@ -57,17 +57,3 @@
     border-radius: 8px;
     object-fit: cover;
 }
-
-.hero-photo-1 {
-    width: 158px;
-    height: 212px;
-    top: 91px;
-    left: 0;
-}
-
-.hero-photo-2 {
-    width: 158px;
-    height: 212px;
-    top: 0;
-    left: 182px;
-}

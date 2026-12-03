@@ -2,6 +2,26 @@ import './Hero.css'
 import heroPhoto1 from '../assets/hero-1.jpg'
 import heroPhoto2 from '../assets/hero-2.jpg'
 
+const photos = [
+    {
+        id: 1,
+        src: heroPhoto1,
+        top: 91,
+        left: 0,
+        width: 158,
+        height: 212
+    },
+    {
+        id: 2,
+        src: heroPhoto2,
+        top: 0,
+        left: 182,
+        width: 158,
+        height: 212
+    },
+
+]
+
 function Hero() {
     return (
         <section className="hero">
@@ -15,8 +35,20 @@ function Hero() {
                 </a>
             </div>
             <div className="hero-images">
-                <img src={heroPhoto1} alt="" className="hero-photo hero-photo-1"/>
-                <img src={heroPhoto2} alt="" className="herp-photo hero-photo-2"/>
+                {photos.map((photo) => (
+                    <img 
+                        key={photo.id}
+                        src={photo.src}
+                        alt=""
+                        className="hero-photo"
+                        style={{
+                            top: photo.top,
+                            left: photo.left,
+                            width: photo.width,
+                            height: photo.height
+                        }}
+                    />
+                ))}
             </div>
         </section>
     );
