@@ -101,9 +101,7 @@ function Hero() {
                         className="hero-photo"
                         style={{
                             top: photo.top,
-                            left: photo.left,
-                            width: photo.width,
-                            height: photo.height
+                            left: photo.left
                         }}
                     />
                 ))}
