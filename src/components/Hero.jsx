@@ -16,89 +16,67 @@ const photos = [
         id: 1,
         src: heroPhoto1,
         top: 91,
-        left: 0,
-        width: 158,
-        height: 212
+        left: 0
     },
     {
         id: 2,
         src: heroPhoto2,
         top: 0,
-        left: 182,
-        width: 158,
-        height: 212
+        left: 182
     },
     {
         id: 3,
         src: heroPhoto3,
         top: 79,
-        left: 364,
-        width: 158,
-        height: 212
+        left: 364
     },
     {
         id: 4,
         src: heroPhoto4,
         top: 212,
-        left: 546,
-        width: 158,
-        height: 212
+        left: 546
     },
     {
         id: 5,
         src: heroPhoto5,
         top: 449,
-        left: 546,
-        width: 158,
-        height: 212
+        left: 546
     },
     {
         id: 6,
         src: heroPhoto6,
         top: 315,
-        left: 364,
-        width: 158,
-        height: 212
+        left: 364
     },
     {
         id: 7,
         src: heroPhoto7,
         top: 551,
-        left: 364,
-        width: 158,
-        height: 212
+        left: 364
     },
     {
         id: 8,
         src: heroPhoto8,
         top: 472,
-        left: 182,
-        width: 158,
-        height: 212
+        left: 182
     },
     {
         id: 9,
         src: heroPhoto9,
         top: 236,
-        left: 182,
-        width: 158,
-        height: 212
+        left: 182
     },
     {
         id: 10,
         src: heroPhoto10,
         top: 327,
-        left: 0,
-        width: 158,
-        height: 212
+        left: 0
     },
     {
         id: 11,
         src: heroPhoto11,
         top: 563,
-        left: 0,
-        width: 158,
-        height: 212
+        left: 0
     },
 ]
 
