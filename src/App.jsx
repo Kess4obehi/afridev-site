@@ -8,6 +8,7 @@ import Services from './components/Services';
 import Team from './components/Team';
 import About from './components/About';
 import Contact from './components/Contact';
+import LogoStrip from './components/LogoStrip';
 
 function App() {
   return (
@@ -15,6 +16,7 @@ function App() {
       <Navbar />
       <main>
         <Hero />
+        <LogoStrip />
         <Services />
         <About />
         <Process />

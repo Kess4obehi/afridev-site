@@ -1,0 +1,22 @@
+.hero-logo {
+    display: flex;
+    height: 156px;
+    gap: 64px;
+    padding: 48px 112px 48px 112px;
+    align-items: center;
+    justify-content: center;
+}
+
+.logo-photo {
+    display: flex;
+    flex-direction: row;
+    height: 60px;
+    gap: 64px;
+    padding: 16px 0 16px 0;
+    align-items: center;
+    justify-content: center;
+}
+
+img {
+    height: 28px;
+}
