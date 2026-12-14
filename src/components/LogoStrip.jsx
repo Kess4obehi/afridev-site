@@ -1,15 +1,16 @@
-import { clientPhotos } from '../data/clientLogos';
+import { clientLogos } from '../data/clientLogos';
 import './LogoStrip.css'
 
 function LogoStrip() {
     return (
-        <section className="hero-logo">
-            <div className="logo-photo">
-                { clientPhotos.map((photo) => (
+        <section className="logo-strip">
+            <div className="logo-strip-row">
+                { clientLogos.map((logo) => (
                     <img
-                        key={photo.id}
-                        src={photo.src}
-                        alt={photo.name}
+                        key={logo.id}
+                        src={logo.src}
+                        alt={logo.name}
+                        style={{ height: logo.height }}
                     />
                 ))}
             </div>
