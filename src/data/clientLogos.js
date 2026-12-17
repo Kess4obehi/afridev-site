@@ -1,8 +1,8 @@
 import airbnbLogo from '../assets/logos/airbnb.png'
-import hubSpotLogo from '../assets/logos/HubSpot.png'
-import googleLogo from '../assets/logos/Google.png'
-import microsoftLogo from '../assets/logos/Microsoft.png'
-import fedExLogo from '../assets/logos/FedEx.png'
+import hubSpotLogo from '../assets/logos/hubSpot.png'
+import googleLogo from '../assets/logos/google.png'
+import microsoftLogo from '../assets/logos/microsoft.png'
+import fedExLogo from '../assets/logos/fedEx.png'
 
 export const clientLogos = [
     {

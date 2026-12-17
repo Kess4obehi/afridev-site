@@ -1,15 +1,13 @@
 .logo-strip {
     display: flex;
-    height: 156px;
-    gap: 64px;
-    padding: 48px 112px 48px 112px;
     justify-content: center;
+    padding: 48px 112px;
 }
 
 .logo-strip-row {
     display: flex;
     height: 60px;
     gap: 64px;
-    padding: 16px 0 16px 0;
+    justify-content: center;
     align-items: center;
 }
