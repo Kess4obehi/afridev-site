@@ -1,4 +1,4 @@
-import './Hero.css'
+import './Hero.css';
 import { heroPhotos } from '../data/heroPhotos';
 
 function Hero() {
@@ -9,10 +9,10 @@ function Hero() {
                     <h1>We Help Build Great Software</h1>
                     <p>We're dedicated to delivering excellence, raising the bar for your business. Our pre-vetted professionals bring a proven track record, ensuring top-quality results for every project.</p>
                 </div>
-                <a className="btn" href="#contact">
-                    Contact Us
-                </a>
-            </div>
+                    <a className="btn" href="#contact">
+                        Contact Us
+                    </a>
+                </div>
             <div className="hero-images">
                 {heroPhotos.map((photo) => (
                     <img 
